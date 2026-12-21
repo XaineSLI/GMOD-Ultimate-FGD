@@ -1,4 +1,4 @@
-# Vizzy's enhanced .fgd's! ![alt text](https://cdn.discordapp.com/emojis/860206945943158844.gif?size=32&quality=lossless) 
+# Vizzy & Xaine's enhanced Garry's Mod .fgd's! ![alt text](https://cdn.discordapp.com/emojis/860206945943158844.gif?size=32&quality=lossless) 
 
 Custom .FGD For Garrysmod/TTT that has extra icons for entities that don't have them + additional improvements & features for various entities
 
