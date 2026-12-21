@@ -1,7 +1,0 @@
-Sprite
-{
-$spriteorientation vp_parallel
-$spriteorigin "[ 0.50 0.50 ]"
-$basetexture "vizzys-icons/ai_relationship_classify"
-$no_fullbright 1
-}
