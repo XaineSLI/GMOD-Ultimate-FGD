@@ -1,30 +1,10 @@
 # Vizzy's enhanced .fgd's! ![alt text](https://cdn.discordapp.com/emojis/860206945943158844.gif?size=32&quality=lossless) 
 
-.FGD's For Mapbase, Entropy Zero 2, Map Labs, Garrysmod/TTT, Half-life 2
-
-<ins>Mapbase install:</ins> Click code, Download .zip, extract, copy & overwrite the `shared_misc` folder at:
-`steamapps\sourcemods\mapbase_shared\shared_misc`
-then add half-life2.fgd to Hammer config.
-
-
-<ins>Entropy Zero 2 install:</ins> Click code, Download .zip, extract, copy & overwrite the `entropyzero2` folder at:
-`steamapps\common\EntropyZero2\entropyzero2`
-then add EntropyZero2.fgd to Hammer config.
-
-
-<ins>Map Labs install:</ins> Click code, Download .zip, extract, copy the 3 folders inside maplabs `/ bin / materials / models` directly to the map lab templates base folder.
-Overwrite if asked. You can also install to /custom folder for cleaner storage. Lastly add half-life2.fgd in /bin folder to Hammer.
-(NOTE: Map Labs FGD's have slightly different values but are otherwise 99% equal to Mapbase FGD's.)
-
+Custom .FGD For Garrysmod/TTT that has extra icons for entities that don't have them + additional improvements & features for various entities
 
 <ins>Garrysmod (x64) install:</ins> Click code, Download .zip, extract, copy & overwrite the `garrysmod` folder at:
 `steamapps\common\garrysmod`
-(NOTE: gmod .fgd's tend to be overwritten with every single game update.)
-
-<ins>Half-Life 2 install:</ins> Click code, Download .zip, extract, copy & overwrite the `Half-Life 2` folder at:
-`steamapps\common\Half-Life 2`
-then add half-life2.fgd to Hammer config.
-
+(NOTE: gmod .fgd's tend to be overwritten with every single game update, I will do my best to keep them up-to-date.)
 
 .psd files are for Adobe Photoshop
 
